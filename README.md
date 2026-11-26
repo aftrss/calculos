@@ -2,7 +2,7 @@
 
 Aplicação C# para efetuar diversos tipos de cálculo
 
-![Aplicação Cálculo](aplicacao.png)
+![Aplicação Cálculo](aplicacao.PNG)
 
 Desenvolvida no âmbito da acção de fprmação **Introdução ao Git e GitHub**
 
